@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Dog Food Premium",
+    "description": "High-quality dog food for adult dogs.",
+    "price": 1200,
+    "image": "/images/dog-food.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Cat Toy Pack",
+    "description": "Fun toys to keep your cat active.",
+    "price": 800,
+    "image": "/images/cat-toys.png"
+  },
+  {
+    "id": 3,
+    "name": "Bird Cage Deluxe",
+    "description": "Spacious and durable bird cage.",
+    "price": 5000,
+    "image": "/images/birds-cage.jpg"
+  }
+]

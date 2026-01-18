@@ -33,7 +33,6 @@ export default function HomePage() {
 
   return (
     <div className="space-y-20">
-      {/* Hero Section */}
       <section className=" py-20 text-center">
         <h1 className="text-5xl font-bold mb-4">
           Everything Your Pet Needs 🐾
@@ -78,7 +77,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Services */}
       <section className="bg-orange-300 text-black py-20 text-center">
         <h2 className="text-3xl font-bold mb-8">Our Services</h2>
         <div className="flex justify-center gap-12 flex-wrap">

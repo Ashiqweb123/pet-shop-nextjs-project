@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🛍️ Item Listing & Details App (Next.js)
 
-## Getting Started
+## 📌 Project Description
 
-First, run the development server:
+This is a simple and professional **Next.js (App Router)** based application that demonstrates user login, item listing, and item details functionality.
+The project focuses on clean UI, responsive design, and proper routing structure using Next.js best practices.
+
+Users can:
+
+* Log in using a simple authentication logic
+* View a public list of items fetched from a JSON source
+* Click on an item to view its full details on a dedicated page
+
+---
+
+## ⚙️ Setup & Installation
+
+Follow the steps below to run the project locally:
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/Ashiqweb123/pet-shop-nextjs-project
+```
+
+2. **Navigate to the project folder**
+
+```bash
+cd pet-shop-frontend
+```
+
+3. **Install dependencies**
+
+```bash
+npm install
+```
+
+4. **Run the development server**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. **Open in browser**
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧭 Route Summary
 
-To learn more about Next.js, take a look at the following resources:
+| Route         | Description                       |
+| ------------- | --------------------------------- |
+| `/login`      | Login page                        |
+| `/items`      | Public item list page             |
+| `/items/[id]` | Item details page (dynamic route) |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ✅ Implemented Features
 
-## Deploy on Vercel
+* Login page with basic authentication
+* Public item listing page
+* Dynamic item details page
+* Data fetching from local JSON
+* Responsive UI using Tailwind CSS
+* Professional card-based layout
+* Client-side routing using Next.js App Router
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔍 Feature Explanation
+
+### 🔐 Login System
+
+A simple login form checks user credentials and redirects the user to the item list page upon successful login.
+
+### 📃 Item List Page
+
+* Publicly accessible
+* Fetches data from a JSON file
+* Displays items in a responsive grid layout
+* Each item card includes name, description, price, and image
+* Each card has a **Details** button
+
+### 📄 Item Details Page
+
+* Dynamic route using `/items/[id]`
+* Shows full details of a selected item
+* Includes image, price, description, category, SKU, and availability
+* Back button for easy navigation
+
+---
+
+## 🎨 UI & Responsiveness
+
+* Built with **Tailwind CSS**
+* Fully responsive for mobile, tablet, and desktop
+* Clean and modern design suitable for real-world projects
+
+---
+
+## 🚀 Tech Stack
+
+* Next.js (App Router)
+* React
+* Tailwind CSS
+* JavaScript (ES6+)
+
+---
+
+## 📌 Notes
+
+This project is created for learning and demonstration purposes and can be easily extended with backend authentication, database integration, and advanced features.
+
+---
+
+**Made with ❤️ using Next.js**
